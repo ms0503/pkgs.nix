@@ -32,15 +32,15 @@
   };
   fcitx5-mozc = {
     pname = "fcitx5-mozc";
-    version = "60aca5d2f4f21063f7936a5366494c709e2dae45";
+    version = "55731a3d804b6e457aba10101c3b5457a370ea7c";
     src = fetchFromGitHub {
       owner = "fcitx";
       repo = "mozc";
-      rev = "60aca5d2f4f21063f7936a5366494c709e2dae45";
+      rev = "55731a3d804b6e457aba10101c3b5457a370ea7c";
       fetchSubmodules = false;
-      sha256 = "sha256-UJobBYIxUrtH2IWGgqvU91bx42ki8wYSGivzgo0g9gw=";
+      sha256 = "sha256-4PHgaJnTt6BjZiaR4TTf4LR3CRYG+HhJE8/VJFxWIMA=";
     };
-    date = "2026-11-20";
+    date = "2026-12-02";
   };
   git-vrc = {
     pname = "git-vrc";
@@ -72,10 +72,10 @@
   };
   mozkey = {
     pname = "mozkey";
-    version = "1.1.0";
+    version = "1.2.0";
     src = fetchurl {
-      url = "https://github.com/koyasi777/mozkey/archive/refs/tags/v1.1.0.tar.gz";
-      sha256 = "sha256-vTumyMCiinPMoeYgDgYk3qKwrhuPIKUmlkaZ2KsmFd8=";
+      url = "https://github.com/koyasi777/mozkey/archive/refs/tags/v1.2.0.tar.gz";
+      sha256 = "sha256-W5o0vVD/5MzBigjptcCOfDN5/NHt9CM/9z1+IBnzgwM=";
     };
   };
   noto-cjk-sans = {
@@ -96,10 +96,10 @@
   };
   noto-fonts = {
     pname = "noto-fonts";
-    version = "2026.11.01";
+    version = "2026.12.01";
     src = fetchurl {
-      url = "https://github.com/notofonts/notofonts.github.io/archive/refs/tags/noto-monthly-release-2026.11.01.tar.gz";
-      sha256 = "sha256-n3VeHd9kIh0SKjzy7WgRLaA5m+0AVW7nFBdIkYBZntw=";
+      url = "https://github.com/notofonts/notofonts.github.io/archive/refs/tags/noto-monthly-release-2026.12.01.tar.gz";
+      sha256 = "sha256-07SJsMr12UwzIZRsknrRFidaZKAYqCgJSR8jorTFxD8=";
     };
   };
   proton-ge-rtsp-bin = {

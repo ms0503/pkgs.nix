@@ -1,4 +1,4 @@
 {
-  fcitx5-mozkey = "sha256-thCV41laOreHX+o4K7JVB6PADoBRwTVp7hRXd3cPi7Y=";
-  mozkey = "sha256-Nm1WX7wex8Pvy6CHSlZzIlwVzxFaDkwZMWzxHXJqgA8=";
+  fcitx5-mozkey = "sha256-FmZ1cxMqXtYj5eb6fbJUsHZFB1Y/LDNz5nkSYYXOszk=";
+  mozkey = "sha256-ns+f1JcoyFPlzrUk5DLONIw+kR7db6dmAXJSfjBqFcI=";
 }
