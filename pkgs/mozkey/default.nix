@@ -231,9 +231,6 @@ stdenv.mkDerivation {
       vendorDeps
       ;
   };
-  patches = [
-    ./3-qt-new-class-name.patch
-  ];
   postFixup = lib.optionalString withIbus ''
     substituteInPlace "$out/share/applications/ibus-setup-mozkey-jp.desktop" \
       --subst-var out
