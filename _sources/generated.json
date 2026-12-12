@@ -43,7 +43,7 @@
     },
     "fcitx5-mozc": {
         "cargoLock": null,
-        "date": "2026-12-02",
+        "date": "2026-12-17",
         "extract": null,
         "name": "fcitx5-mozc",
         "passthru": null,
@@ -55,12 +55,12 @@
             "name": null,
             "owner": "fcitx",
             "repo": "mozc",
-            "rev": "55731a3d804b6e457aba10101c3b5457a370ea7c",
-            "sha256": "sha256-4PHgaJnTt6BjZiaR4TTf4LR3CRYG+HhJE8/VJFxWIMA=",
+            "rev": "3cf598cad2d689083a06c826db00213fa2378c60",
+            "sha256": "sha256-kcx7aVa2KVHw6ziTEeVad92awbGdzStmFcDMNtHNcnY=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "55731a3d804b6e457aba10101c3b5457a370ea7c"
+        "version": "3cf598cad2d689083a06c826db00213fa2378c60"
     },
     "git-vrc": {
         "cargoLock": null,
@@ -122,11 +122,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-W5o0vVD/5MzBigjptcCOfDN5/NHt9CM/9z1+IBnzgwM=",
+            "sha256": "sha256-Z3VCM5Zsm7s3n9G81XeOFckIjKVfBqrBNL0kTgpPjC0=",
             "type": "url",
-            "url": "https://github.com/koyasi777/mozkey/archive/refs/tags/v1.2.0.tar.gz"
+            "url": "https://github.com/koyasi777/mozkey/archive/refs/tags/v1.4.0.tar.gz"
         },
-        "version": "1.2.0"
+        "version": "1.4.0"
     },
     "noto-cjk-sans": {
         "cargoLock": null,

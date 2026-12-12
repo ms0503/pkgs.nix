@@ -32,15 +32,15 @@
   };
   fcitx5-mozc = {
     pname = "fcitx5-mozc";
-    version = "55731a3d804b6e457aba10101c3b5457a370ea7c";
+    version = "3cf598cad2d689083a06c826db00213fa2378c60";
     src = fetchFromGitHub {
       owner = "fcitx";
       repo = "mozc";
-      rev = "55731a3d804b6e457aba10101c3b5457a370ea7c";
+      rev = "3cf598cad2d689083a06c826db00213fa2378c60";
       fetchSubmodules = false;
-      sha256 = "sha256-4PHgaJnTt6BjZiaR4TTf4LR3CRYG+HhJE8/VJFxWIMA=";
+      sha256 = "sha256-kcx7aVa2KVHw6ziTEeVad92awbGdzStmFcDMNtHNcnY=";
     };
-    date = "2026-12-02";
+    date = "2026-12-17";
   };
   git-vrc = {
     pname = "git-vrc";
@@ -72,10 +72,10 @@
   };
   mozkey = {
     pname = "mozkey";
-    version = "1.2.0";
+    version = "1.4.0";
     src = fetchurl {
-      url = "https://github.com/koyasi777/mozkey/archive/refs/tags/v1.2.0.tar.gz";
-      sha256 = "sha256-W5o0vVD/5MzBigjptcCOfDN5/NHt9CM/9z1+IBnzgwM=";
+      url = "https://github.com/koyasi777/mozkey/archive/refs/tags/v1.4.0.tar.gz";
+      sha256 = "sha256-Z3VCM5Zsm7s3n9G81XeOFckIjKVfBqrBNL0kTgpPjC0=";
     };
   };
   noto-cjk-sans = {
