@@ -32,15 +32,15 @@
   };
   fcitx5-mozc = {
     pname = "fcitx5-mozc";
-    version = "55731a3d804b6e457aba10101c3b5457a370ea7c";
+    version = "785ed3a861dea1ee54ab0bb8964b21737fd5660e";
     src = fetchFromGitHub {
       owner = "fcitx";
       repo = "mozc";
-      rev = "55731a3d804b6e457aba10101c3b5457a370ea7c";
+      rev = "785ed3a861dea1ee54ab0bb8964b21737fd5660e";
       fetchSubmodules = false;
-      sha256 = "sha256-4PHgaJnTt6BjZiaR4TTf4LR3CRYG+HhJE8/VJFxWIMA=";
+      sha256 = "sha256-65uumS3yBScM5UWtIhvqYlgyYMvJu5mQo8OFu/ud2lE=";
     };
-    date = "2026-12-02";
+    date = "2026-12-25";
   };
   git-vrc = {
     pname = "git-vrc";
@@ -64,18 +64,18 @@
   };
   microsoft-edit = {
     pname = "microsoft-edit";
-    version = "2.0.0";
+    version = "2.1.0";
     src = fetchurl {
-      url = "https://github.com/microsoft/edit/archive/refs/tags/v2.0.0.tar.gz";
-      sha256 = "sha256-812jCcXz2SsQ5cSyJn5NXinYCbKqRg6AMmsR9/66cqU=";
+      url = "https://github.com/microsoft/edit/archive/refs/tags/v2.1.0.tar.gz";
+      sha256 = "sha256-/Ge+b4TA+8hkYQGV7YyW+AbMR4Nu39DhIFp0P8fsvTw=";
     };
   };
   mozkey = {
     pname = "mozkey";
-    version = "1.2.0";
+    version = "1.4.0";
     src = fetchurl {
-      url = "https://github.com/koyasi777/mozkey/archive/refs/tags/v1.2.0.tar.gz";
-      sha256 = "sha256-W5o0vVD/5MzBigjptcCOfDN5/NHt9CM/9z1+IBnzgwM=";
+      url = "https://github.com/koyasi777/mozkey/archive/refs/tags/v1.4.0.tar.gz";
+      sha256 = "sha256-Z3VCM5Zsm7s3n9G81XeOFckIjKVfBqrBNL0kTgpPjC0=";
     };
   };
   noto-cjk-sans = {

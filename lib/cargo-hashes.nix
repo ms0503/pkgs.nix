@@ -13,7 +13,7 @@
   hashes = {
     git-vrc = "sha256-/vO8xkD0uW0kqF8RzvAw2/TAvmDI5N8GZD0f6S6lY+M=";
     karukan = "sha256-fn9TjaIuYy4z65iUZxPntLacj7vIEpVgr2HrGkyTGag=";
-    microsoft-edit = "sha256-r7AR6Mf13UUeooPV5/8gyp7HvmOeSaOJNotWWqU10SQ=";
+    microsoft-edit = "sha256-I4z2TCulXxteL/8s/fRHkPPlA/5fZAlEusBrC2t9K78=";
     zifu = "sha256-bQMFznDsAsF2KhTryry2eLImtBdDS6/27/DB4OzSejI=";
   };
 }

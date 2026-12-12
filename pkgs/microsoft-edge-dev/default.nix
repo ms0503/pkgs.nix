@@ -14,10 +14,10 @@
 }:
 let
   src = fetchurl {
-    hash = "sha256-ybcSMWEGqW4T1752+QquSoqR++24OMumeNtt4zFEAeg=";
+    hash = "sha256-x2kJOxnIBpEP02iOJxx6dVqMMgyd/DsmavDuKiYezEU=";
     url = "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-dev/microsoft-edge-dev_${version}-1_amd64.deb";
   };
-  version = "160.0.4435.0";
+  version = "161.0.4465.0";
 in
 (microsoft-edge.override {
   withSymlink = false;
